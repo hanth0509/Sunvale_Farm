@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace Layer_lab._3D_Casual_Character
 {
@@ -40,11 +41,11 @@ namespace Layer_lab._3D_Casual_Character
             PlayerPrefs.Save();
         }
 
-        public void ResultPlayer(){
-            CharacterSkinController.Instance.SaveActivePartsIndexes();
-            SavePlayerName();
+        public void ResultPlayer()
+        {
             NameUI.SetActive(false);
             resultPlayerName.text = playerName.text;
+            SceneManager.LoadScene("Farm");
         }
     }
 }
